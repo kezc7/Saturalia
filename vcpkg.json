@@ -1,0 +1,11 @@
+{
+  "name": "saturalia",
+  "version-semver": "1.0.0",
+  "description": "The Twelve Gifts of Saturalia — Part 12 Grand Finale (SE/AE/VR)",
+  "license": "GPL-3.0-or-later",
+  "dependencies": [
+    "commonlibsse-ng",
+    "spdlog",
+    "catch2"
+  ]
+}
